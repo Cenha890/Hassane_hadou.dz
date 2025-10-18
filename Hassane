@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hassane | روابط التواصل</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #1e1e2f, #3b3b98);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      margin: 10px 0;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    .links {
+      margin-top: 25px;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    .links a {
+      color: white;
+      font-size: 26px;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      color: #00ffff;
+      transform: scale(1.2);
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 12px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://i.imgur.com/4ZQZ4bN.png" alt="Avatar" class="avatar" />
+    <h1>Hassane</h1>
+    <p>تابعني على شبكات التواصل الاجتماعي 👇</p>
+    <div class="links">
+      <a href="https://www.facebook.com/hassane.hadouu" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/hassane_hadou" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@hassane_hadou" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://www.snapchat.com/add/hassane_hadou" target="_blank"><i class="fab fa-snapchat"></i></a>
+    </div>
+    <footer>© 2025 Hassane</footer>
+  </div>
+</body>
+</html>
